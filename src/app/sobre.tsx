@@ -54,7 +54,7 @@ export default function SobreScreen() {
 
         <View style={styles.section}>
           <Text style={styles.sectionTitle}>Desenvolvido por: </Text>
-          <Text style={styles.sectionTitle}>João Vitor Cordeiro Juliano - 4510306525</Text>
+          <Text style={styles.sectionTitle}>Marco Antônio Portilho Vasconcellos</Text>
           <Text style={styles.text}>
             Projeto desenvolvido como atividade prática de desenvolvimento mobile.
           </Text>

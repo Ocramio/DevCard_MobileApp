@@ -309,6 +309,6 @@ npx expo start -c
 
 ## Desenvolvido por 
 
-### João Vitor Cordeiro Juliano - 4510306525
+### Marco Antônio Portilho Vasconcellos
 
 Projeto desenvolvido como atividade prática de desenvolvimento mobile com React Native e Expo.
